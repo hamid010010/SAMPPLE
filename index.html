@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحه فرود پارس‌پک</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Vazirmatn', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+    
+    <style>
+        /* Smooth scrolling for the carousel */
+        #product-track {
+            transition: transform 0.5s ease-in-out;
+        }
+        /* Custom scrollbar for carousel on small screens (optional) */
+        @media (max-width: 767px) {
+            #product-carousel-wrapper {
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none; /* Firefox */
+                -ms-overflow-style: none;  /* IE 10+ */
+            }
+            #product-carousel-wrapper::-webkit-scrollbar { 
+                display: none; /* Safari and Chrome */
+            }
+            #product-track {
+                /* On mobile, we use native scroll, so JS translation is not needed */
+                transform: none !important; 
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <main class="container mx-auto max-w-7xl px-4 py-8 space-y-12">
+
+        <section class="bg-white rounded-xl shadow-lg p-6">
+            <h2 class="text-xl font-bold text-gray-900 mb-6 text-center">
+                بیمه، لوازم و خدمات نصب و بازگشت
+            </h2>
+            
+            <div class="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-5">
+                
+                <a href="#" class="service-card group">
+                    <svg class="w-12 h-12 text-blue-600 mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75l3 3m0 0l3-3m-3 3v-7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <h3 class="font-bold text-gray-800 text-md">بیمه شخص ثالث</h3>
+                    <p class="text-gray-500 text-sm mt-1">تضمین رانندگی امن</p>
+                </a>
+                
+                <a href="#" class="service-card group">
+                    <svg class="w-12 h-12 text-blue-600 mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <h3 class="font-bold text-gray-800 text-md">بیمه بدنه</h3>
+                    <p class="text-gray-500 text-sm mt-1">جبران خسارت خودرو</p>
+                </a>
+                
+                <a href="#" class="service-card group">
+                    <svg class="w-12 h-12 text-blue-600 mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
+                    </svg>
+                    <h3 class="font-bold text-gray-800 text-md">بیمه آتش‌سوزی</h3>
+                    <p class="text-gray-500 text-sm mt-1">برای منازل و مراکز</p>
+                </a>
+                
+                <a href="#" class="service-card group">
+                    <svg class="w-12 h-12 text-blue-600 mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h6m3-3.75l-3.75 3.75m3.75-3.75L16.5 15.75m-3.75 3.75h.008v.008h-.008v-.008z" />
+                    </svg>
+                    <h3 class="font-bold text-gray-800 text-md">خرید اقساطی</h3>
+                    <p class="text-gray-500 text-sm mt-1">کالا و خدمات</p>
+                </a>
+                
+                <a href="#" class="service-card group">
+                    <svg class="w-12 h-12 text-blue-600 mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z" />
+                    </svg>
+                    <h3 class="font-bold text-gray-800 text-md">بیمه موتور</h3>
+                    <p class="text-gray-500 text-sm mt-1">موتورسیکلت</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="h-48 rounded-lg bg-blue-600 text-white flex items-center justify-center text-2xl font-bold p-4 shadow-lg">
+            [جای بنر تبلیغاتی شما]
+        </section>
+
+        <section>
+            <h2 class="text-xl font-bold text-gray-900 mb-4">
+                پیشنهادهای ویژه
+            </h2>
+            
+            <div class="relative">
+                
+                <div id="product-carousel-wrapper" class="md:overflow-hidden">
+                    
+                    <div id="product-track" class="flex pb-4 -m-2 p-2">
+                        
+                        <div class="product-card">
+                            <img src="https://via.placeholder.com/300x300/eee/999?text=Tool" alt="دریل شارژی" class="product-image">
+                            <div class="p-3">
+                                <h4 class="product-title">دریل شارژی ۱۲ ولت</h4>
+                                <div class="mt-3">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <span class="text-gray-400 text-xs line-through">۲,۸۰۰,۰۰۰</span>
+                                        <span class="discount-badge">۱۲٪</span>
+                                    </div>
+                                    <div class="product-price">
+                                        ۲,۵۰۰,۰۰۰ <span class="text-sm font-normal mr-1">تومان</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card">
+                            <img src="https://via.placeholder.com/300x300/eee/999?text=Tool" alt="مینی فرز" class="product-image">
+                            <div class="p-3">
+                                <h4 class="product-title">مینی فرز دسته بلند</h4>
+                                <div class="mt-3">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <span class="text-gray-400 text-xs line-through">۲,۱۰۰,۰۰۰</span>
+                                        <span class="discount-badge">۱۰٪</span>
+                                    </div>
+                                    <div class="product-price">
+                                        ۱,۸۹۰,۰۰۰ <span class="text-sm font-normal mr-1">تومان</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card">
+                            <img src="https://via.placeholder.com/300x300/eee/999?text=Tool" alt="جعبه ابزار" class="product-image">
+                            <div class="p-3">
+                                <h4 class="product-title">جعبه ابزار فلزی</h4>
+                                <div class="mt-3">
+                                    <div class="flex justify-between items-center mb-1 h-5">
+                                        </div>
+                                    <div class="product-price">
+                                        ۹۵۰,۰۰۰ <span class="text-sm font-normal mr-1">تومان</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card">
+                            <img src="https://via.placeholder.com/300x300/eee/999?text=Tool" alt="دریل چکشی" class="product-image">
+                            <div class="p-3">
+                                <h4 class="product-title">دریل چکشی ۱۳ میلی‌متری</h4>
+                                <div class="mt-3">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <span class="text-gray-400 text-xs line-through">۳,۵۰۰,۰۰۰</span>
+                                        <span class="discount-badge">۹٪</span>
+                                    </div>
+                                    <div class="product-price">
+                                        ۳,۲۰۰,۰۰۰ <span class="text-sm font-normal mr-1">تومان</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card">
+                            <img src="https://via.placeholder.com/300x300/eee/999?text=Tool" alt="اینورتر" class="product-image">
+                            <div class="p-3">
+                                <h4 class="product-title">اینورتر جوشکاری</h4>
+                                <div class="mt-3">
+                                    <div class="flex justify-between items-center mb-1 h-5">
+                                        </div>
+                                    <div class="product-price">
+                                        ۴,۱۰۰,۰۰۰ <span class="text-sm font-normal mr-1">تومان</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card">
+                            <img src="https://via.placeholder.com/300x300/eee/999?text=Tool" alt="پیچ‌گوشتی" class="product-image">
+                            <div class="p-3">
+                                <h4 class="product-title">پیچ‌گوشتی شارژی</h4>
+                                <div class="mt-3">
+                                    <div class="flex justify-between items-center mb-1">
+                                        <span class="text-gray-400 text-xs line-through">۱,۵۰۰,۰۰۰</span>
+                                        <span class="discount-badge">۲۰٪</span>
+                                    </div>
+                                    <div class="product-price">
+                                        ۱,۲۰۰,۰۰۰ <span class="text-sm font-normal mr-1">تومان</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                         <div class="product-card">
+                            <img src="https://via.placeholder.com/300x300/eee/999?text=Tool" alt="آچار" class="product-image">
+                            <div class="p-3">
+                                <h4 class="product-title">مجموعه آچار یکسر رینگی</h4>
+                                <div class="mt-3">
+                                    <div class="flex justify-between items-center mb-1 h-5">
+                                        </div>
+                                    <div class="product-price">
+                                        ۱,۷۵۰,۰۰۰ <span class="text-sm font-normal mr-1">تومان</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div> </div> <button id="carousel-prev-btn" class="carousel-btn right-2 disabled:opacity-30 disabled:cursor-not-allowed">
+                    <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                    </svg>
+                </button>
+                
+                <button id="carousel-next-btn" class="carousel-btn left-2">
+                    <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+                    </svg>
+                </button>
+                
+            </div> </section>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const track = document.getElementById('product-track');
+            const prevBtn = document.getElementById('carousel-prev-btn');
+            const nextBtn = document.getElementById('carousel-next-btn');
+            const cards = document.querySelectorAll('.product-card');
+            
+            // Check if elements exist before proceeding
+            if (!track || !prevBtn || !nextBtn || cards.length === 0) {
+                console.warn('Carousel elements not found.');
+                return;
+            }
+
+            let currentIndex = 0;
+            let cardWidth = 0;
+            let visibleCards = 5; // Default for large screens
+
+            function updateCarousel() {
+                // Determine visible cards based on screen width
+                if (window.innerWidth < 1024) { // lg breakpoint
+                    visibleCards = 4;
+                }
+                if (window.innerWidth < 768) { // md breakpoint
+                    // On mobile, we use native scroll, so JS logic is disabled.
+                    // We also hide the buttons via CSS (hidden md:flex)
+                    return;
+                }
+                
+                // On desktop, recalculate widths
+                visibleCards = 5; // lg: 5 cards
+                if (window.innerWidth < 1280) { // xl breakpoint (approx)
+                     visibleCards = 4; // lg: 4 cards
+                }
+
+                // Calculate the width of a single card.
+                // We use offsetWidth which includes padding/border.
+                cardWidth = cards[0].offsetWidth;
+                
+                // Calculate total cards that can be "hidden"
+                const maxIndex = cards.length - visibleCards;
+                
+                // Clamp currentIndex to valid range
+                if (currentIndex > maxIndex) {
+                    currentIndex = maxIndex;
+                }
+                if (currentIndex < 0) {
+                    currentIndex = 0;
+                }
+
+                // Apply the translation
+                // We move by the card's full width (including margins/padding handled by offsetWidth)
+                // Note: We move in a positive direction because of RTL.
+                const offset = currentIndex * cardWidth;
+                track.style.transform = `translateX(${offset}px)`;
+
+                // Update button states
+                // In RTL, "next" moves to the left (negative index), "prev" moves to the right (positive index)
+                prevBtn.disabled = currentIndex === 0;
+                nextBtn.disabled = currentIndex >= maxIndex;
+            }
+            
+            // In RTL:
+            // "Next" button (left arrow) should decrease index (move left)
+            nextBtn.addEventListener('click', () => {
+                currentIndex++;
+                updateCarousel();
+            });
+
+            // "Previous" button (right arrow) should increase index (move right)
+            prevBtn.addEventListener('click', () => {
+                currentIndex--;
+                updateCarousel();
+            });
+            
+            // Re-calculate on window resize
+            window.addEventListener('resize', updateCarousel);
+            
+            // Initial setup
+            updateCarousel();
+        });
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer components {
+            /* Shared styles for the top 5 service cards */
+            .service-card {
+                @apply bg-white rounded-xl shadow-md p-6 
+                       flex flex-col items-center text-center
+                       border border-transparent 
+                       transition-all duration-300 ease-in-out
+                       transform hover:scale-105 hover:shadow-lg group-hover:border-blue-500;
+            }
+            
+            /* Shared styles for each product card in the carousel */
+            .product-card {
+                /* Responsive widths:
+                  - 1/2 width on mobile (2 cards visible)
+                  - 1/4 width on tablet (4 cards visible)
+                  - 1/5 width on desktop (5 cards visible)
+                  
+                  On mobile (md and down), this uses native scroll.
+                  On desktop, JS controls the width.
+                */
+                @apply flex-shrink-0 w-1/2 md:w-1/4 lg:w-1/5 p-2;
+            }
+            
+            .product-image {
+                @apply w-full h-36 md:h-44 object-cover rounded-t-lg bg-gray-200;
+            }
+            
+            .product-title {
+                @apply text-sm font-semibold text-gray-800 truncate h-10;
+            }
+            
+            .discount-badge {
+                @apply bg-red-500 text-white text-xs font-bold px-2 py-0.5 rounded-full;
+            }
+            
+            .product-price {
+                @apply text-left text-lg font-bold text-gray-900;
+            }
+            
+            /* Shared styles for carousel navigation buttons */
+            .carousel-btn {
+                @apply absolute top-1/2 -translate-y-1/2
+                       bg-white rounded-full shadow-md
+                       w-10 h-10 flex items-center justify-center
+                       text-gray-700 hover:bg-gray-100
+                       transition-all duration-200
+                       hidden md:flex; /* Hide on mobile, show on desktop */
+            }
+        }
+    </style>
+
+</body>
+</html>
